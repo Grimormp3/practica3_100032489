@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <title>Practica 3 - Div y tablas</title>
+  </head>
+  <body>
+
+    <!-- El encabezado de la página -->
+    <div id="encabezado">
+    <div style="background-color: blue ; padding: 10px;">
+      <b><h1 style="font-family: Arial, sans-serif;">Aprendiendo a como hacer tablas en HTML :D - Carlos Grimaldo - L.S.C </h1></b>
+    </div>
+
+        <!-- Esta es la navegación interna -->
+    <div id="navegacion">
+    <div style="background-color: rgb(106, 192, 221); padding: 10px;">
+      <ul>
+        <li><a href="#Horario">Horario</a></li>
+        <li><a href="#Calificaciones">Calificaciones</a></li>
+        <li><a href="#TemaLibre">Tabla de elección libre</a></li>
+      </ul>
+    </div>
+
+    <!-- Esta es la sección de tablas -->
+    <div id="tablas">
+    <div style="background-color: lightblue; padding: 10px;">
+
+    <!-- Esta es la tabla de horario-->
+      <h2 id="Horario">Horario</h2>
+      <table h2 style="background-color: lightgray;" border="5">
+        <tr><th colspan="6">Mi Horario de clases</th></tr>
+        <tr><th>Hora</th><th>Lunes</th><th>Martes</th><th>Miércoles</th><th>Jueves</th><th>Viernes</th></tr>
+        <tr><td>8:00</td><td>Prog. Web</td><td>Matemáticas</td><td>Inglés</td><td>Español</td><td>Química</td></tr>
+        <tr><td>10:00</td><td>Bases de Datos</td><td>Prog. Web</td><td>Física</td><td>Deportes</td><td>Ingles</td></tr>
+        <tr><td>12:00</td><td>Sociedad Actual</td><td>Proyectos Ambientales</td><td>Ingles</td><td>Administración</td><td>Contabilidad</td></tr>
+        <tr><td>02:00</td><td>Algoritmos</td><td>Estructura de Datos</td><td>Compiladores</td><td>Deportes</td><td>Ingles</td></tr>
+        <tr><td>03:00</td><td>Hora Libre</td><td>Matemáticas</td><td>Algoritmos</td><td>Compiladores</td><td>Ingles</td></tr>
+      </table>
+
+      <!-- Esta es la tabla de calificaciones -->
+
+      <h2 id="Calificaciones">Calificaciones</h2>
+      <table border="6">
+        <thead>
+          <tr><th>Materia</th><th>P1</th><th>P2</th><th>P3</th><th>Promedio</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Prog. Web</td><td>90</td><td>85</td><td>92</td><td>89</td></tr>
+          <tr><td>Bases de Datos</td><td>80</td><td>88</td><td>84</td><td>84</td></tr>
+          <tr><td>Matemáticas</td><td>85</td><td>80</td><td>80</td><td>81.67</td></tr>
+          <tr><td>Español</td><td>90</td><td>85</td><td>88</td><td>87.67</td></tr>
+          <tr><td>Química</td><td>88</td><td>82</td><td>85</td><td>85</td></tr>
+          <tr><td>Ingles</td><td>85</td><td>80</td><td>82</td><td>82.33</td></tr>
+          <tr><td>Algoritmos</td><td>85</td><td>80</td><td>80</td><td>81.67</td></tr>
+          <tr><td>Proyectos Ambientales</td><td>80</td><td>85</td><td>82</td><td>82.33</td></tr>
+          <tr><td>Compiladores</td><td>90</td><td>88</td><td>85</td><td>87.67</td></tr>
+          <tr><td>Contabilidad</td><td>85</td><td>80</td><td>82</td><td>82.33</td></tr>
+          <tr><td>Administración</td><td>80</td><td>85</td><td>82</td><td>82.33</td></tr>
+          <tr><td>Deportes</td><td>90</td><td>95</td><td>85</td><td>89.67</td></tr>
+          <tr><td>Estructura de Datos</td><td>85</td><td>80</td><td>80</td><td>81.67</td></tr>
+          <tr><td>Física</td><td>70</td><td>60</td><td>90</td><td>73.33</td></tr>
+        </tbody>
+        <tfoot>
+          <tr><td colspan="4"> <b>Promedio General</b></td><td><b>83.62</b></td></tr>
+        </tfoot>
+      </table>
+
+
+      <!-- Esta es la tabla de elección libre -->
+      <h2 id="TemaLibre">Tabla de elección libre - Mi biblioteca de juegos de steam</h2>
+      <table border="6">
+          <tr><th>Género</th><th>Juego</th><th>Precio</th><th>Horas jugadas</th></tr>
+          <tr><td rowspan="3"><b>RPG</b></td><td>Elden Ring</td><td>$980 pesos mexicanos</td><td>80hrs <p>(No lo juego mucho)</p></td></tr>
+          <tr><td>Sekiro shadows die twice</td><td>$1,300 pesos mexicanos</td><td>250hrs <p>(Lo juego bastante)</p></td></tr>
+          <tr><td>Minecraft Dungeons</td><td>$350 pesos mexicanos</td><td>100hrs <p>(Es algo repetitivo pero es divertido)</p></td></tr>
+          <tr><td rowspan="2"><b>Shooter/disparos</b></td><td>Fortnite</td><td>Gratis</td><td>480+hrs <p>(Es un juego muy especial para mí, ya que lo llevo jugando desde hace años y es un juego que me vio crecer)</p></td></tr>
+          <tr><td>Valorant</td><td>Gratis</td><td>200hrs <p>(Es un juego competitivo y entretenido, me hace enojar mucho)</p></td></tr>
+          <tr><td rowspan="2"><b>Simulación</b></td><td>Stardew Valley</td><td>$150 pesos mexicanos</td><td>150hrs<p>(Es un juego de simulación de cultivo y construcción, me gusta mucho)</p></td></tr>
+          <tr><td>Pc Building Simulator</td><td>"Gratis"</td><td>80hrs <p>(Es un juego de simulación de construcción de computadoras, pongo "" por que lo consegui gratis en la tienda de epic games cuando lo estaban dando gratis)</p></td></tr>
+      </table>
+
+    </div>
+
+    <!-- Esta es el pie de página -->
+    <div id="pie"> <div style="background-color: blue; padding: 15px;">
+        <div style="font-family: Arial, sans-serif;">
+        <div style="text-align: center;">
+        <h1 style="font-size: 5xl;">
+            <p style="color: white;">Carlos Grimaldo — L.S.C — Semestre 5 — 26 de agosto del 2026</p>
+        </h1>
+      </div>
+
+  </body>
+</html>
